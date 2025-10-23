@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F5F5F5</color>
+    <color name="primary_text">#212121</color>
+    <color name="connected_bg">#4CAF50</color>
+    <color name="connected_text">#FFFFFF</color>
+    <color name="disconnected_bg">#F44336</color>
+    <color name="disconnected_text">#FFFFFF</color>
+    <color name="button_bg">#2196F3</color>
+</resources>
