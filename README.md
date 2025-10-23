@@ -1,0 +1,1 @@
+diro start
